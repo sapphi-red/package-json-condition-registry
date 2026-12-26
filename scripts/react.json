@@ -1,0 +1,6 @@
+{
+  "react-server": {
+    "name": "React Server Components",
+    "description": "Selects the entry point for React Server Components."
+  }
+}

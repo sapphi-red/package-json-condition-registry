@@ -1,0 +1,6 @@
+{
+  "browser": "Selects an entry point for any web browser environment, such as an implementation that uses browser APIs.",
+  "development": "Selects an entry point for development, where a package may run extra checks or provide detailed error messages. Resolvers must never enable development and production together.",
+  "production": "Selects an entry point for production, where a package may omit development checks and diagnostic messages to reduce overhead. Resolvers must never enable production and development together.",
+  "types": "Lets type checkers and other typing tools locate the type declarations for an entry point. List this condition first so those tools find the declarations before a matching JavaScript entry point."
+}

@@ -1,0 +1,9 @@
+{
+  "default": "Always matches. Place this fallback last.",
+  "import": "Static or dynamic ES module imports.",
+  "module-sync": "ES modules with no top-level await anywhere in their dependency graph, suitable for synchronous loading.",
+  "node": "Node.js runtime.",
+  "node-addons": "Node.js with native addons enabled.",
+  "require": "Requests made through require().",
+  "worker": "Matches the Web Worker entry point and all its dependencies, including requests through import(), require(), and import.meta.resolve(). Threads created with node:worker_threads are excluded, even when a Web Worker creates them."
+}

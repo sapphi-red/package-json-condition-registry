@@ -1,0 +1,60 @@
+{
+  "electron": {
+    "description": "Electron targets.",
+    "name": "Electron",
+    "website": "https://www.electronjs.org/",
+    "sources": [
+      "webpack"
+    ]
+  },
+  "less": {
+    "description": "Less stylesheet resolution.",
+    "name": "Less",
+    "website": "https://lesscss.org/",
+    "sources": [
+      "Vite"
+    ]
+  },
+  "module": {
+    "description": "ES module entry point for bundlers.",
+    "sources": [
+      "Vite",
+      "webpack"
+    ]
+  },
+  "nwjs": {
+    "description": "NW.js targets.",
+    "name": "NW.js",
+    "website": "https://nwjs.io/",
+    "sources": [
+      "webpack"
+    ]
+  },
+  "sass": {
+    "description": "Sass stylesheet resolution.",
+    "name": "Sass",
+    "website": "https://sass-lang.com/",
+    "sources": [
+      "Vite"
+    ]
+  },
+  "style": {
+    "description": "Stylesheet imports.",
+    "sources": [
+      "Vite",
+      "webpack"
+    ]
+  },
+  "webpack": {
+    "description": "Requests resolved by webpack.",
+    "sources": [
+      "webpack"
+    ]
+  },
+  "worker": {
+    "description": "Worker targets and worker dependencies.",
+    "sources": [
+      "webpack"
+    ]
+  }
+}

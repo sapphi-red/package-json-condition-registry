@@ -1,0 +1,298 @@
+{
+  "sources": {
+    "WinterTC": "https://github.com/WinterTC55/runtime-keys/blob/main/runtime-keys.json",
+    "Node.js": "https://nodejs.org/docs/latest/api/packages.html#conditional-exports",
+    "Node.js Community": "https://nodejs.org/docs/latest/api/packages.html#community-conditions-definitions",
+    "React RFC 227": "https://github.com/reactjs/rfcs/blob/main/text/0227-server-module-conventions.md#react-server-conditional-exports",
+    "Svelte": "https://svelte.dev/docs/kit/packaging",
+    "Storybook": "https://storybook.js.org/docs/writing-stories/mocking-data-and-modules/mocking-modules#configuration",
+    "Vite": "https://vite.dev/config/shared-options#resolve-conditions",
+    "webpack": "https://webpack.js.org/configuration/resolve/#resolveconditionnames"
+  },
+  "conditions": {
+    "andromeda": {
+      "description": "Andromeda runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://tryandromeda.dev"
+    },
+    "arvancloud": {
+      "description": "Edge Computing runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://www.arvancloud.ir/en/products/edge-computing"
+    },
+    "azion": {
+      "description": "Edge Functions runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://www.azion.com/en/products/edge-functions/"
+    },
+    "browser": {
+      "description": "Selects an entry point for any web browser environment, such as an implementation that uses browser APIs.",
+      "sources": [
+        "Node.js Community"
+      ]
+    },
+    "bun": {
+      "description": "Bun runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://bun.sh/"
+    },
+    "convex": {
+      "description": "Convex Runtime runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://docs.convex.dev/functions/runtimes#default-convex-runtime"
+    },
+    "default": {
+      "description": "Always matches. Place this fallback last.",
+      "sources": [
+        "Node.js"
+      ]
+    },
+    "deno": {
+      "description": "Deno runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://deno.com"
+    },
+    "development": {
+      "description": "Selects an entry point for development, where a package may run extra checks or provide detailed error messages. Resolvers must never enable development and production together.",
+      "sources": [
+        "Node.js Community"
+      ]
+    },
+    "edge-light": {
+      "description": "Edge Light runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://edge-runtime.vercel.app/"
+    },
+    "edge-routine": {
+      "description": "edge-routine runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://www.alibabacloud.com/help/en/dynamic-route-for-cdn/latest/er-overview"
+    },
+    "electron": {
+      "description": "Electron targets.",
+      "sources": [
+        "WinterTC",
+        "webpack"
+      ],
+      "website": "https://www.electronjs.org/"
+    },
+    "fastly": {
+      "description": "JavaScript on Compute@Edge runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://developer.fastly.com/learning/compute/javascript/"
+    },
+    "import": {
+      "description": "Static or dynamic ES module imports.",
+      "sources": [
+        "Node.js"
+      ]
+    },
+    "kiesel": {
+      "description": "Kiesel runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://kiesel.dev/"
+    },
+    "lagon": {
+      "description": "Lagon Runtime runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://lagon.app"
+    },
+    "less": {
+      "description": "Less stylesheet resolution.",
+      "sources": [
+        "Vite"
+      ],
+      "website": "https://lesscss.org/"
+    },
+    "moddable": {
+      "description": "Moddable SDK runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://www.moddable.com/"
+    },
+    "module": {
+      "description": "ES module entry point for bundlers.",
+      "sources": [
+        "Vite",
+        "webpack"
+      ]
+    },
+    "module-sync": {
+      "description": "ES modules with no top-level await anywhere in their dependency graph, suitable for synchronous loading.",
+      "sources": [
+        "Node.js"
+      ]
+    },
+    "netlify": {
+      "description": "Edge Functions runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://docs.netlify.com/edge-functions/overview/"
+    },
+    "node": {
+      "description": "Node.js runtime.",
+      "sources": [
+        "WinterTC",
+        "Node.js"
+      ],
+      "website": "https://nodejs.org"
+    },
+    "node-addons": {
+      "description": "Node.js with native addons enabled.",
+      "sources": [
+        "Node.js"
+      ]
+    },
+    "nwjs": {
+      "description": "NW.js targets.",
+      "sources": [
+        "webpack"
+      ],
+      "website": "https://nwjs.io/"
+    },
+    "production": {
+      "description": "Selects an entry point for production, where a package may omit development checks and diagnostic messages to reduce overhead. Resolvers must never enable production and development together.",
+      "sources": [
+        "Node.js Community"
+      ]
+    },
+    "pythonmonkey": {
+      "description": "PythonMonkey runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://pythonmonkey.io"
+    },
+    "quickjs": {
+      "description": "QuickJS runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://bellard.org/quickjs/"
+    },
+    "quickjs-ng": {
+      "description": "QuickJS-NG runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://quickjs-ng.github.io/quickjs/"
+    },
+    "react-native": {
+      "description": "React Native runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://reactnative.dev/"
+    },
+    "react-server": {
+      "description": "Selects the entry point for React Server Components.",
+      "sources": [
+        "WinterTC",
+        "React RFC 227"
+      ],
+      "website": "https://react.dev/"
+    },
+    "require": {
+      "description": "Requests made through require().",
+      "sources": [
+        "Node.js"
+      ]
+    },
+    "rhino": {
+      "description": "Rhino runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://rhino.github.io/"
+    },
+    "sass": {
+      "description": "Sass stylesheet resolution.",
+      "sources": [
+        "Vite"
+      ],
+      "website": "https://sass-lang.com/"
+    },
+    "storybook": {
+      "description": "Selects a module implementation for Storybook, such as a mock used in stories.",
+      "sources": [
+        "Storybook"
+      ]
+    },
+    "style": {
+      "description": "Stylesheet imports.",
+      "sources": [
+        "Vite",
+        "webpack"
+      ]
+    },
+    "svelte": {
+      "description": "Selects the entry point for a Svelte component library when resolved by Svelte-aware tooling.",
+      "sources": [
+        "Svelte"
+      ]
+    },
+    "test": {
+      "description": "Selects a module implementation shared by Storybook and test environments that enable this condition.",
+      "sources": [
+        "Storybook"
+      ]
+    },
+    "types": {
+      "description": "Lets type checkers and other typing tools locate the type declarations for an entry point. List this condition first so those tools find the declarations before a matching JavaScript entry point.",
+      "sources": [
+        "Node.js Community"
+      ]
+    },
+    "wasmer": {
+      "description": "Wasmer Edge runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://wasmer.io/products/edge"
+    },
+    "webpack": {
+      "description": "Requests resolved by webpack.",
+      "sources": [
+        "webpack"
+      ]
+    },
+    "worker": {
+      "description": "Matches the Web Worker entry point and all its dependencies, including requests through import(), require(), and import.meta.resolve(). Threads created with node:worker_threads are excluded, even when a Web Worker creates them.",
+      "sources": [
+        "Node.js",
+        "webpack"
+      ]
+    },
+    "workerd": {
+      "description": "workerd runtime.",
+      "sources": [
+        "WinterTC"
+      ],
+      "website": "https://workers.cloudflare.com/"
+    }
+  }
+}

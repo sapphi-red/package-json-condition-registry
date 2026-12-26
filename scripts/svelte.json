@@ -1,0 +1,3 @@
+{
+  "svelte": "Selects the entry point for a Svelte component library when resolved by Svelte-aware tooling."
+}

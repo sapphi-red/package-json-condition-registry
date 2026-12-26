@@ -1,0 +1,4 @@
+{
+  "storybook": "Selects a module implementation for Storybook, such as a mock used in stories.",
+  "test": "Selects a module implementation shared by Storybook and test environments that enable this condition."
+}
